@@ -3,7 +3,7 @@ React storefront for the E-Commerce API.
 Live: https://react-ecommerce-romza.runasp.net/ | API: https://github.com/Romzaa/E_Commerce_Backend
 
 ## Stack
-React (Create React App) [add only what you used: Bootstrap / Tailwind / MUI / Sass]
+React (Create React App) [Bootstrap]
 
 ## Features
 - Product browsing, product details, wishlist, cart
